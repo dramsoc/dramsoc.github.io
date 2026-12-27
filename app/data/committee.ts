@@ -160,5 +160,6 @@ export const committee: CommitteeListing[] = [
                 email: "mystifercat@dramsoc.org",
             },
         ],
+        image: "/assets/img/committe/mistifer-cat.jpg"
     },
 ];
