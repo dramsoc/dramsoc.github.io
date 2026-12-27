@@ -1,0 +1,1 @@
+import{t}from"./jsx-runtime-Bf9orcBD.js";var e=t();function n({children:t}){return e.jsx(`div`,{className:`flex flex-col justify-between min-h-screen`,children:t})}export{n as t};

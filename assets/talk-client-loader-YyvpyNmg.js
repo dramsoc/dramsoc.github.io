@@ -1,0 +1,1 @@
+import{E as e}from"./utils-MMIp77hS.js";async function t({}){throw e(`/#talk`)}export{t as clientLoader};

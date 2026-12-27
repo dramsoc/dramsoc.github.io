@@ -1,0 +1,1 @@
+import{n,o as e,t}from"./jsx-runtime-Bf9orcBD.js";import{t as r}from"./BaseLayoutComponent-NsRJKZ75.js";var i=t(),a=e(function(){return i.jsx(r,{children:i.jsx(n,{})})});export{a as default};

@@ -1,0 +1,1 @@
+import{t}from"./jsx-runtime-Bf9orcBD.js";var e=t(),n=({id:t,className:n,children:r})=>e.jsx(`div`,{className:`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full ${n}`,id:t,children:r});export{n as t};
